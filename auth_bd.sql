@@ -1,0 +1,13 @@
+CREATE TABLE dojos (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    db_name VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE users (
+    id SERIAL PRIMARY KEY,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    role VARCHAR(20) NOT NULL,
+    dojo_id INTEGER REFERENCES dojos(id)
+);

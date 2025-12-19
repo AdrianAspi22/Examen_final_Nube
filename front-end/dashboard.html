@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dojo - Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h2>Gestion del Dojo</h2>
+
+  <section>
+    <h3>Crear Alumno</h3>
+    <input type="text" id="studentName" placeholder="Nombre del alumno">
+    <input type="text" id="studentBelt" placeholder="Cinturon inicial">
+    <button id="btnCreateStudent">Crear Alumno</button>
+  </section>
+
+  <section>
+    <h3>Ascender Alumno</h3>
+    <input type="number" id="studentId" placeholder="ID del alumno">
+    <input type="text" id="newBelt" placeholder="Nuevo cinturon">
+    <button id="btnPromote">Ascender</button>
+  </section>
+
+  <button id="btnLogout">Cerrar sesion</button>
+
+  <p id="message"></p>
+
+  <script src="app.js"></script>
+</body>
+</html>
